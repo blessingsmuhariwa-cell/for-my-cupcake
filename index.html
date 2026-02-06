@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>for my mamie ❤️ | valentine's surprise</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=dancing+script:wght@700&family=poppins:wght@300;400;500;600;700&family=nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=great+vibes&family=sacramento&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'poppins', 'nunito', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #ffb8d9, #ffd6e7, #ffafbd);
+            min-height: 100vh;
+            color: #5a3d5c;
+            overflow-x: hidden;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewbox="0 0 100 100"><path fill="%23ff6b9d" opacity="0.1" d="m50,0 c27.614,0 50,22.386 50,50 c0,27.614 -22.386,50 -50,50 c-27.614,0 -50,-22.386 -50,-50 c0,-27.614 22.386,-50 50,-50 z m0,20 c13.254,0 24,10.746 24,24 c0,13.254 -10.746,24 -24,24 c-13.254,0 -24,-10.746 -24,-24 c0,-13.254 10.746,-24 24,-24 z"></path></svg>');
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hearts-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            overflow: hidden;
+        }
+        
+        .heart {
+            position: absolute;
+            background-color: #ff6b9d;
+            width: 20px;
+            height: 20px;
+            transform: rotate(45deg);
+            animation: float 6s infinite ease-in-out;
+            opacity: 0.6;
+        }
+        
+        .heart:before, .heart:after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background-color: #ff6b9d;
+            border-radius: 50%;
+        }
+        
+        .heart:before {
+            top: -10px;
+            left: 0;
+        }
+        
+        .heart:after {
+            top: 0;
+            left: -10px;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: rotate(45deg) translatey(0); }
+            50% { transform: rotate(45deg) translatey(-20px); }
+        }
+        
+        .main-title {
+            font-family: 'great vibes', cursive;
+            font-size: 4.5rem;
+            color: #e63946;
+            margin-bottom: 15px;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .main-title:after {
+            content: '❤️💍🦢🦋';
+            position: absolute;
+            font-size: 2.5rem;
+            right: -100px;
+            top: 10px;
+            animation: sparkle 2s infinite alternate;
+        }
+        
+        @keyframes sparkle {
+            0% { opacity: 0.7; transform: scale(1); }
+            100% { opacity: 1; transform: scale(1.1); }
+        }
+        
+        .greeting {
+            font-family: 'sacramento', cursive;
+            font-size: 2.8rem;
+            color: #9d4edd;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .subtitle {
+            font-family: 'poppins', sans-serif;
+            font-size: 1.5rem;
+            color: #5a3d5c;
+            margin-bottom: 30px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .subtitle:after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(to right, transparent, #ff6b9d, transparent);
+            bottom: -15px;
+            left: 0;
+        }
+        
+        .love-letter {
+            background-color: rgba(255, 255, 255, 0.92);
+            border-radius: 25px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            border: 3px solid #ffc8dd;
+            position: relative;
+            overflow: hidden;
+            transform-style: preserve-3d;
+        }
+        
+        .love-letter:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 12px;
+            height: 100%;
+            background: linear-gradient(to bottom, #ff6b9d, #ffafcc, #cdb4db);
+        }
+        
+        .letter-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        
+        .letter-icon {
+            font-size: 3rem;
+            color: #e63946;
+            margin-right: 20px;
+        }
+        
+        .letter-title {
+            font-family: 'dancing script', cursive;
+            font-size: 2.8rem;
+            color: #e63946;
+        }
+        
+        .letter-content {
+            line-height: 1.9;
+            font-size: 1.15rem;
+            margin-bottom: 20px;
+            text-align: justify;
+            padding-left: 20px;
+        }
+        
+        .highlight {
+            background-color: #ffebf0;
+            padding: 3px 10px;
+            border-radius: 8px;
+            font-weight: 600;
+            color: #d63384;
+            margin: 0 2px;
+        }
+        
+        .emojis {
+            font-size: 1.4rem;
+            margin: 0 5px;
+        }
+        
+        .signature {
+            font-family: 'sacramento', cursive;
+            font-size: 2.5rem;
+            color: #9d4edd;
+            text-align: right;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px dashed #ffafcc;
+        }
+        
+        .characters-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin: 50px 0;
+        }
+        
+        .character-card {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+            border: 3px solid #ffc8dd;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .character-card:hover {
+            transform: translatey(-15px) scale(1.03);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+        
+        .character-card:after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, #ff6b9d, #9d4edd);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .character-name {
+            font-family: 'great vibes', cursive;
+            font-size: 2.5rem;
+            color: #e63946;
+            margin-bottom: 10px;
+        }
+        
+        .character-alias {
+            font-style: italic;
+            color: #9d4edd;
+            margin-bottom: 20px;
+            font-weight: 500;
+            font-size: 1.2rem;
+        }
+        
+        .character-img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 20px auto;
+            border: 7px solid #ffafcc;
+            background: linear-gradient(135deg, #ffafcc, #cdb4db);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4.5rem;
+            color: white;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .kakashi {
+            background: linear-gradient(135deg, #a2d2ff, #bde0fe);
+        }
+        
+        .hinata {
+            background: linear-gradient(135deg, #ffafcc, #ffc8dd);
+        }
+        
+        .memory-section {
+            background-color: rgba(255, 255, 255, 0.92);
+            border-radius: 25px;
+            padding: 40px;
+            margin: 50px 0;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            border: 3px solid #cdb4db;
+            position: relative;
+        }
+        
+        .memory-title {
+            font-family: 'great vibes', cursive;
+            font-size: 2.8rem;
+            color: #9d4edd;
+            margin-bottom: 30px;
+            text-align: center;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translatex(-50%);
+        }
+        
+        .memory-title:before, .memory-title:after {
+            content: '✨';
+            position: absolute;
+            top: 10px;
+            font-size: 1.8rem;
+        }
+        
+        .memory-title:before {
+            left: -50px;
+        }
+        
+        .memory-title:after {
+            right: -50px;
+        }
+        
+        .memory-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .memory-item {
+            background-color: white;
+            border-radius: 18px;
+            padding: 25px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            border-left: 7px solid #ff6b9d;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .memory-item:hover {
+            transform: translatey(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .memory-item:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, #ff6b9d, #9d4edd);
+        }
+        
+        .memory-icon {
+            font-size: 2.5rem;
+            color: #ff6b9d;
+            margin-bottom: 20px;
+        }
+        
+        .memory-date {
+            font-weight: 700;
+            color: #9d4edd;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .memory-date:before {
+            content: '📅';
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .chocolate-surprise {
+            background: linear-gradient(135deg, #ffafcc, #cdb4db, #bde0fe);
+            border-radius: 25px;
+            padding: 50px 40px;
+            margin: 50px 0;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            border: 4px solid #e63946;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .chocolate-surprise:before {
+            content: '';
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background-color: rgba(255, 255, 255, 0.25);
+            border-radius: 50%;
+            top: -75px;
+            right: -75px;
+        }
+        
+        .chocolate-surprise:after {
+            content: '';
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            bottom: -60px;
+            left: -60px;
+        }
+        
+        .chocolate-title {
+            font-family: 'great vibes', cursive;
+            font-size: 3rem;
+            color: #5a3d5c;
+            margin-bottom: 25px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .chocolate-text {
+            font-size: 1.3rem;
+            margin-bottom: 35px;
+            color: #5a3d5c;
+            line-height: 1.8;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .chocolate-btn {
+            background: linear-gradient(135deg, #e63946, #d63384);
+            color: white;
+            border: none;
+            padding: 18px 40px;
+            font-size: 1.3rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 700;
+            box-shadow: 0 10px 20px rgba(230, 57, 70, 0.4);
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+        }
+        
+        .chocolate-btn:hover {
+            background: linear-gradient(135deg, #d63384, #9d4edd);
+            transform: scale(1.08) translatey(-5px);
+            box-shadow: 0 15px 30px rgba(230, 57, 70, 0.5);
+        }
+        
+        .music-section {
+            background-color: rgba(255, 255, 255, 0.92);
+            border-radius: 25px;
+            padding: 40px;
+            margin: 50px 0;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            border: 3px solid #ffafcc;
+            position: relative;
+        }
+        
+        .music-title {
+            font-family: 'great vibes', cursive;
+            font-size: 2.8rem;
+            color: #e63946;
+            margin-bottom: 25px;
+        }
+        
+        .music-player {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 550px;
+            margin: 0 auto;
+            border: 3px solid #cdb4db;
+            box-shadow: inset 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .song-title {
+            font-size: 1.5rem;
+            color: #9d4edd;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .artist {
+            color: #6c757d;
+            margin-bottom: 25px;
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+        
+        .play-btn {
+            background: linear-gradient(135deg, #9d4edd, #7b2cbf);
+            color: white;
+            border: none;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            font-size: 1.8rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 10px 20px rgba(157, 78, 221, 0.3);
+        }
+        
+        .play-btn:hover {
+            background: linear-gradient(135deg, #7b2cbf, #5a189a);
+            transform: scale(1.15) rotate(10deg);
+            box-shadow: 0 15px 30px rgba(157, 78, 221, 0.4);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #5a3d5c;
+            font-size: 1.1rem;
+            border-top: 3px solid #ffafcc;
+            margin-top: 50px;
+            background-color: rgba(255, 255, 255, 0.7);
+            border-radius: 20px 20px 0 0;
+        }
+        
+        .footer-text {
+            font-family: 'sacramento', cursive;
+            font-size: 2.2rem;
+            color: #e63946;
+            margin-top: 15px;
+        }
+        
+        /* progress bar */
+        .progress-container {
+            width: 100%;
+            height: 6px;
+            background-color: rgba(255, 255, 255, 0.2);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+        
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(to right, #ff6b9d, #9d4edd, #a2d2ff);
+            width: 0%;
+            transition: width 0.1s;
+        }
+        
+        /* responsive */
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 3rem;
+            }
+            
+            .main-title:after {
+                right: -80px;
+                font-size: 2rem;
+                top: 5px;
+            }
+            
+            .greeting {
+                font-size: 2.2rem;
+            }
+            
+            .letter-title {
+                font-size: 2.2rem;
+            }
+            
+            .letter-content {
+                font-size: 1rem;
+                padding-left: 10px;
+            }
+            
+            .character-card {
+                width: 100%;
+                max-width: 320px;
+            }
+            
+            .memory-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .chocolate-title {
+                font-size: 2.5rem;
+            }
+        }
+        
+        /* animations */
+        @keyframes fadein {
+            from { opacity: 0; transform: translatey(30px); }
+            to { opacity: 1; transform: translatey(0); }
+        }
+        
+        .fade-in {
+            animation: fadein 1.2s ease-out;
+        }
+        
+        /* floating emojis */
+        .floating-emoji {
+            position: fixed;
+            font-size: 25px;
+            z-index: 999;
+            pointer-events: none;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <!-- scroll progress bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressbar"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <div class="hearts-bg" id="heartsbg"></div>
+            <h1 class="main-title fade-in">for my mamie</h1>
+            <div class="greeting fade-in">dear mamie <span class="emojis">🥺❤️💍🦢🦋</span></div>
+            <div class="subtitle fade-in">my hinata, my mrs. m, my forever valentine</div>
+        </header>
+        
+        <section class="love-letter fade-in">
+            <div class="letter-header">
+                <div class="letter-icon">💌</div>
+                <h2 class="letter-title">my valentine's letter to you</h2>
+            </div>
+            
+            <div class="letter-content">
+                <p>my dearest <span class="highlight">mamie</span> <span class="emojis">🥺❤️</span>, my beautiful <span class="highlight">mrs. m</span>, my precious <span class="highlight">hinata</span>...</p>
+                
+                <p>from that first moment i saw your messages as "hinata" in that group, my heart knew something was different. you weren't just another person online - you were the missing piece i didn't even know i was searching for. our shared love for anime brought us together, but it was your soul that made me stay.</p>
+                
+                <p>i remember being so scared to meet you for the first time <span class="emojis">🥺</span>. all my insecurities screamed at me, telling me i wasn't enough. but you... you were worth every fear, every moment of anxiety. and when <span class="highlight">february 14, 2025</span> finally came, and i saw you standing there - my beautiful mamie in person - my world changed forever.</p>
+                
+                <p>our shy glances, the racing hearts, the way we couldn't even look each other in the eye at first <span class="emojis">🦋</span>... it was the most beautiful beginning to our real-life story. buying chips together, going to the lodge, taking pictures and videos, laughing until our cheeks hurt - that day is forever etched in my heart.</p>
+                
+                <p>every moment since then has been a treasure <span class="emojis">💍</span>: you visiting me in ntcheu, our walks together, smoking weed on hills while watching spongebob, our magical week in zomba where we cooked together, played gta and blood strike, watched our favorite anime, and built our own little world. you introducing me to water sort, us watching sassy the sasquatch and the big lez show - these are our memories, our story.</p>
+ 
